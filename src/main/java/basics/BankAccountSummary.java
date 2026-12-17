@@ -1,23 +1,4 @@
 package basics;
-
-public class BankAccountSummary {
-    public static void main(String[] args) {
-        String accountHolder = "Ash";
-        int accountNumber = 12345678;
-        double accountBalance = 2500.75;
-        boolean isActive = true;
-
-        System.out.println("===== BANK ACCOUNT SUMMARY =====");
-        System.out.println();
-        System.out.println("Account Holder: " + accountHolder);
-        System.out.println("Account Number: " + accountNumber);
-        System.out.println("Account Balance: $" + accountBalance);
-        System.out.println("Active: " + isActive);
-        System.out.println();
-        System.out.println("================================");
-    }
-}
-
 /*
 🎯 Independent Exercise #1 — Bank Account Summary
 Let's put your knowledge into practice.
@@ -51,4 +32,23 @@ Rules
 - Try writing the entire program from memory.
 
 Exercise created by: ChatGPT
+Solution written by: Ash Algabsani
  */
+
+public class BankAccountSummary {
+    public static void main(String[] args) {
+        String accountHolder = "Ash";
+        int accountNumber = 12345678;
+        double accountBalance = 2500.75;
+        boolean isActive = true;
+
+        System.out.println("===== BANK ACCOUNT SUMMARY =====");
+        System.out.println();
+        System.out.println("Account Holder: " + accountHolder);
+        System.out.println("Account Number: " + accountNumber);
+        System.out.println("Account Balance: $" + accountBalance);
+        System.out.println("Active: " + isActive);
+        System.out.println();
+        System.out.println("================================");
+    }
+};
