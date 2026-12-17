@@ -20,7 +20,7 @@ through Hyperskill and independent practice.
 ## Topics Covered
 
 - [x] Introduction to Java
-- [ ] Variables and data types
+- [x] Variables and data types
 - [ ] Operators
 - [ ] Conditional statements
 - [ ] Loops
