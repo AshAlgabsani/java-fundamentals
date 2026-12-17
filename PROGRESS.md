@@ -43,7 +43,7 @@
 - Begin the Simple Chat Bot with Java project.
 
 ---
-## Day 1 — December 15, 2026
+## Day 1 — December 16, 2026
 
 ### Topics Learned
 
