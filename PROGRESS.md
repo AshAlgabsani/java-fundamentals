@@ -1,5 +1,49 @@
 # Learning Progress
 
+## Day 3 — December 18, 2026
+
+### Topics Learned
+- Java coding style conventions
+- Variable naming conventions and camelCase
+- Formatted output using printf()
+- Scanner input handling and newline consumption
+- Introduction to BigDecimal for precise decimal calculations
+- Forward and reverse for loops
+- Array indexing and loop counters
+- Introduction to static methods, parameters, and arguments
+- Introduction to access modifiers and return types
+
+### Accomplishments
+- Completed the First Steps in Java section on Hyperskill.
+- Completed Independent Exercise #2 — Bank Deposit Calculator.
+- Implemented BigDecimal for monetary calculations.
+- Manually tested the deposit calculator.
+- Completed all five stages of my first guided Java project.
+- Created and managed a separate GitHub repository for the project.
+- Practiced committing changes throughout project development stages.
+
+### Completed Projects
+- [Simple Chat Bot — Lucia](https://github.com/AshAlgabsani/simple-chat-bot)
+
+### Challenges
+- Distinguishing loop counters from array indexes.
+- Understanding Scanner behavior when switching input methods.
+- Understanding the difference between static and access modifiers.
+
+### Areas to Reinforce
+- Understanding method declarations and return types.
+- Breaking problems into smaller, manageable steps.
+- Mentally tracing program execution before coding.
+- Formatted console output.
+
+### Next Steps
+- Begin the Command Line Basics section.
+- Learn about operating systems and Linux.
+- Practice compiling and running Java from the command line.
+- Continue strengthening Java fundamentals.
+
+---
+
 ## Day 2 — December 17, 2026
 
 ### Topics Learned
@@ -43,6 +87,7 @@
 - Begin the Simple Chat Bot with Java project.
 
 ---
+
 ## Day 1 — December 16, 2026
 
 ### Topics Learned

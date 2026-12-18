@@ -1,26 +1,31 @@
 # Java Fundamentals
 
-My journey learning Java and backend software engineering
-through Hyperskill and independent practice.
+My journey learning Java and backend software engineering through
+Hyperskill, guided projects, and independent programming exercises.
 
 ## Goals
 
-- Develop strong programming fundamentals.
+- Develop strong Java programming fundamentals.
 - Improve problem-solving and algorithmic thinking.
-- Learn object-oriented programming.
+- Learn object-oriented programming and software design principles.
 - Build backend applications using Java and Spring Boot.
+- Develop practical skills applicable to banking / financial systems and tech.
 
 ## Technologies
 
-- Java 21
+- Java 21 (LTS)
 - IntelliJ IDEA
 - Gradle
 - Git and GitHub
 
-## Topics Covered
+## Learning Roadmap
 
 - [x] Introduction to Java
 - [x] Variables and data types
+- [x] Primitive and reference types
+- [x] Reading user input with Scanner
+- [x] Coding style and naming conventions
+- [ ] Command line basics
 - [ ] Operators
 - [ ] Conditional statements
 - [ ] Loops
@@ -33,6 +38,29 @@ through Hyperskill and independent practice.
 - [ ] Collections
 - [ ] Multithreading
 
+## Independent Exercises
+
+Exercises completed independently to reinforce concepts learned
+throughout the curriculum.
+
+| Exercise | Concepts Practiced |
+|---|---|
+| [Hello World](src/main/java/basics/HelloWorld.java) | Basic syntax and console output |
+| [Bank Account Summary](src/main/java/basics/BankAccountSummary.java) | Variables, data types, and string concatenation |
+| [Bank Deposit Calculator](src/main/java/basics/BankDepositCalculator.java) | Scanner, BigDecimal, arithmetic, and formatted output |
+
+## Completed Guided Projects
+
+Projects completed as part of the Hyperskill curriculum and
+maintained in separate repositories.
+
+| Project | Difficulty | Concepts Practiced | Status |
+|---|---|---|---|
+| [Simple Chat Bot — Lucia](https://github.com/AshAlgabsani/simple-chat-bot) | Easy | Scanner, arithmetic, for loops, and static methods | Completed |
+
 ## Learning Progress
 
-[Progress Journal](PROGRESS.md)
+I document my daily learning progress, completed exercises,
+challenges, and areas for improvement in my progress journal.
+
+[View Progress Journal](PROGRESS.md)
