@@ -1,5 +1,50 @@
 # Learning Progress
 
+## Day 4 — December 19, 2026
+
+### Topics Learned
+
+- Operating systems and their core responsibilities
+- Introduction to Linux
+- Command-line interfaces, parameters, and options
+- JVM architecture and runtime memory areas
+- Heap and stack memory
+- Garbage collection and JIT compilation
+- Introduction to JVM configuration options
+- Java compilation and execution through the command line
+- Variable scope and block scope
+- String accumulation using the `+=` operator
+- Forward and reverse array traversal
+
+### Accomplishments
+
+- Completed Chapter 3 — Command Line Basics on Hyperskill.
+- Completed Independent Exercise #3 — Stock Portfolio Summary.
+- Independently constructed forward and reverse loops with correct boundaries.
+- Used a single array to display stock symbols in both directions.
+- Applied string accumulation to separate data processing from output.
+- Used BigDecimal and printf() to format monetary values.
+- Reviewed the differences between classes, objects, and instances.
+- Reviewed how javac and java compile and execute Java programs.
+
+### Challenges
+
+- Understanding JVM components and advanced configuration options.
+
+### Areas to Reinforce
+
+- Variable scope
+- JVM memory management and configuration.
+- Classes, objects, and instances.
+
+### Next Steps
+
+- Begin Chapter 4 — Arithmetic and Primitive Type Operations.
+- Practice arithmetic operators and mathematical expressions.
+- Continue strengthening problem-solving skills through independent exercises.
+
+---
+
 ## Day 3 — December 18, 2026
 
 ### Topics Learned

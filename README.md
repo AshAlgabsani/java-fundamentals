@@ -9,7 +9,7 @@ Hyperskill, guided projects, and independent programming exercises.
 - Improve problem-solving and algorithmic thinking.
 - Learn object-oriented programming and software design principles.
 - Build backend applications using Java and Spring Boot.
-- Develop practical skills applicable to banking / financial systems and tech.
+- Develop practical skills applicable to banking, financial systems, and technology.
 
 ## Technologies
 
@@ -25,7 +25,7 @@ Hyperskill, guided projects, and independent programming exercises.
 - [x] Primitive and reference types
 - [x] Reading user input with Scanner
 - [x] Coding style and naming conventions
-- [ ] Command line basics
+- [x] Command line basics
 - [ ] Operators
 - [ ] Conditional statements
 - [ ] Loops
@@ -40,14 +40,14 @@ Hyperskill, guided projects, and independent programming exercises.
 
 ## Independent Exercises
 
-Exercises completed independently to reinforce concepts learned
-throughout the curriculum.
+Exercises completed to reinforce concepts learned throughout the curriculum.
 
 | Exercise | Concepts Practiced |
 |---|---|
 | [Hello World](src/main/java/basics/HelloWorld.java) | Basic syntax and console output |
 | [Bank Account Summary](src/main/java/basics/BankAccountSummary.java) | Variables, data types, and string concatenation |
 | [Bank Deposit Calculator](src/main/java/basics/BankDepositCalculator.java) | Scanner, BigDecimal, arithmetic, and formatted output |
+| [Stock Portfolio Summary](src/main/java/basics/StockPortfolioSummary.java) | Arrays, forward and reverse loops, variable scope, string accumulation, and formatted output |
 
 ## Completed Guided Projects
 
