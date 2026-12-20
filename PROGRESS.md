@@ -1,5 +1,45 @@
 # Learning Progress
 
+## Day 5 — December 20, 2026
+
+### Topics Learned
+
+- Arithmetic operators and mathematical expressions
+- Operator precedence and order of operations
+- Integer division and remainder operations
+- Exponentiation using Math.pow()
+- Introduction to explicit type casting and narrowing conversions
+- Introduction to rounding policies using BigDecimal and RoundingMode
+- Introduction to object-oriented programming concepts
+- Static versus instance methods
+
+### Accomplishments
+
+- Completed Arithmetic Operations in Chapter 4 on Hyperskill.
+- Completed a knowledge review of previously learned concepts.
+- Practiced variable scope, assignment, and accumulation.
+- Reinforced forward and reverse array traversal.
+- Reviewed JVM memory management and configuration options.
+- Explored decimal precision and rounding in financial applications.
+- Reviewed the relationship between classes, objects, and instances.
+
+### Challenges
+
+- Remembering array boundaries during forward and reverse traversal.
+- Understanding when explicit type casting is necessary.
+
+### Areas to Reinforce
+
+- Variable scope and accumulation.
+- Type conversions and numerical precision.
+
+### Next Steps
+
+- Continue Chapter 4 — Arithmetic and Primitive Type Operations.
+- Complete Integer Types and Operations.
+- Continue strengthening problem-solving skills through independent exercises.
+
+---
 ## Day 4 — December 19, 2026
 
 ### Topics Learned
