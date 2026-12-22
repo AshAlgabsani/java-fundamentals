@@ -1,5 +1,47 @@
 # Learning Progress
 
+## Day 6 — December 22, 2026
+
+### Topics Learned
+
+- Integer types and their storage limits
+- Integer overflow and numerical boundaries
+- Integer division and remainder operations
+- Reading multiple integers using Scanner
+- Introduction to increment and decrement operators
+- Introduction to prefix and postfix notation
+
+### Accomplishments
+
+- Completed Integer Types and Operations on Hyperskill.
+- Completed a knowledge review of previously learned concepts.
+- Practiced forward and reverse array traversal.
+- Reinforced variable scope, accumulation, and formatted output.
+- Reviewed static methods, return types, parameters, and arguments.
+- Practiced calculating whole shares and remaining cash.
+- Practiced converting minutes into hours and remaining minutes.
+- Explored the difference between fixed and unknown input counts.
+
+### Challenges
+
+- Translating real-world problems into mathematical expressions.
+- Recognizing when to use integer division and remainder operators.
+- Avoiding unnecessary calculations and conditional statements.
+
+### Areas to Reinforce
+
+- Problem decomposition and pattern recognition.
+- Integer division and remainder operations.
+- While loops and handling an unknown number of inputs.
+
+### Next Steps
+
+- Resume Increment and Decrement.
+- Continue Chapter 4 — Arithmetic and Primitive Type Operations.
+- Complete Independent Exercise #4.
+- Continue strengthening independent problem-solving skills.
+
+---
 ## Day 5 — December 20, 2026
 
 ### Topics Learned
