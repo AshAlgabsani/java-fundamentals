@@ -1,5 +1,44 @@
 # Learning Progress
 
+## Day 8 — December 25, 2026
+
+### Topics Learned
+
+- Floating-point types and operations
+- Differences between `float` and `double`
+- Integer division versus floating-point division
+- Introduction to primitive types versus wrapper classes
+- Introduction to `BigDecimal` arithmetic methods
+
+### Accomplishments
+
+- Completed the Day 8 knowledge retention assessment.
+- Completed Floating-point Types and Operations on Hyperskill.
+- Successfully implemented mathematical expressions using user input.
+- Translated a scientific formula into Java code.
+- Successfully constructed forward and reverse array loops.
+- Practiced breaking down a brokerage share purchasing problem.
+- Reviewed variable types, method declarations, and arithmetic operations.
+
+### Challenges
+
+- Understanding arithmetic operations involving `BigDecimal`.
+- Tracking stored variable values during increment and decrement operations stages, even though getting the final result correct.
+
+### Areas to Reinforce
+
+- Type compatibility and arithmetic operations.
+- Prefix and postfix operators.
+- `BigDecimal` methods for financial calculations.
+
+### Next Steps
+
+- Complete Independent Exercise #4.
+- Begin Boolean Type and Operations — True and False.
+- Continue developing problem-solving skills through practical programming exercises.
+
+---
+
 ## Day 6 — December 22, 2026
 
 ### Topics Learned
