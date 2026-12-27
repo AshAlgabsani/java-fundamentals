@@ -157,14 +157,8 @@ public class TradingRiskCalculator {
         // Convert both risk and reward into BigDecimals
         BigDecimal risk;
         BigDecimal reward;
-
-        try {
-            risk = new BigDecimal(riskToRewardRatio[0].trim());
-            reward = new BigDecimal(riskToRewardRatio[1].trim());
-        } catch (NumberFormatException e) {
-            System.out.println("Both sides of the ratio must be numbers.");
-            return;
-        }
+        risk = new BigDecimal(riskToRewardRatio[0].trim());
+        reward = new BigDecimal(riskToRewardRatio[1].trim());
 
         // Ensure both risk and reward are positive
         if (risk.signum() <= 0 || reward.signum() <= 0) {

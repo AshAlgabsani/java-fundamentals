@@ -1,4 +1,57 @@
 # Learning Progress
+---
+
+## Day 9 — December 26, 2026
+
+### Topics Learned
+
+- Financial calculations using BigDecimal
+- Introduction to conditional statements using `if`, `else if`, and `else`
+- Introduction to Boolean expressions and logical operators
+- String manipulation using `split()`, `trim()`, and `toLowerCase()`
+- Converting strings into BigDecimal objects
+- Input validation and early returns
+- Rounding strategies using RoundingMode
+- Introduction to Locale and input normalization
+- Variable scope and conditional assignment
+
+### Accomplishments
+
+- Completed Independent Exercise #4 — Trading Risk Calculator.
+- Expanded the original exercise to support five futures instruments.
+- Implemented position sizing for standard and micro contracts.
+- Calculated risk budgets, planned dollar risk, and potential profit.
+- Converted stop-loss distances between points and ticks.
+- Implemented risk-to-reward ratio parsing and validation.
+- Practiced handling invalid user inputs.
+- Applied research and documentation to solve unfamiliar programming problems.
+- Committed and pushed the completed application to GitHub.
+
+### Challenges
+
+- Translating mathematical relationships into programming logic.
+- Understanding BigDecimal arithmetic and rounding behavior.
+- Identifying redundant calculations as application requirements evolved.
+- Implementing input validation for different data types.
+
+### Areas to Reinforce
+
+- BigDecimal methods and rounding modes.
+- Boolean expressions and logical operators.
+- String parsing and data type conversion.
+- Variable scope and initialization.
+- Problem decomposition.
+- Refactoring code as requirements change.
+- Exception handling fundamentals.
+
+### Next Steps
+
+- Begin Boolean Type and Operations — True and False on Hyperskill.
+- Continue Chapter 4 — Arithmetic and Primitive Type Operations.
+- Reinforce concepts introduced through the Trading Risk Calculator.
+- Continue developing independent problem-solving skills.
+
+---
 
 ## Day 8 — December 25, 2026
 

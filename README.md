@@ -40,7 +40,7 @@ Hyperskill, guided projects, and independent programming exercises.
 
 ## Independent Exercises
 
-Exercises completed to reinforce concepts learned throughout the curriculum.
+Exercises completed independently to reinforce concepts learned throughout the Hyperskill curriculum and ChatGPT mentorship.
 
 | Exercise | Concepts Practiced |
 |---|---|
@@ -48,6 +48,7 @@ Exercises completed to reinforce concepts learned throughout the curriculum.
 | [Bank Account Summary](src/main/java/basics/BankAccountSummary.java) | Variables, data types, and string concatenation |
 | [Bank Deposit Calculator](src/main/java/basics/BankDepositCalculator.java) | Scanner, BigDecimal, arithmetic, and formatted output |
 | [Stock Portfolio Summary](src/main/java/basics/StockPortfolioSummary.java) | Arrays, forward and reverse loops, variable scope, string accumulation, and formatted output |
+| [Trading Risk Calculator](src/main/java/basics/TradingRiskCalculator.java) | BigDecimal, conditionals, input validation, string parsing, rounding, and position sizing |
 
 ## Completed Guided Projects
 
