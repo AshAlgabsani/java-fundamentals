@@ -1,5 +1,83 @@
 # Learning Progress
 ---
+## Day 11 — December 29, 2026
+
+### Topics Learned
+
+- Boolean data type and logical expressions
+- Logical operators `&&`, `||`, and `!`
+- Reading Boolean input using `nextBoolean()`
+- Modulo division and remainder calculations
+- Differences between integer division and modulo division
+- Introduction to binary numbers and the base-2 numeral system
+- Converting binary numbers to decimal and vice versa
+- Binary counting and bit positions
+- Relationship between bits, bytes, and primitive data types
+
+### Accomplishments
+
+- Completed Boolean Type and Operations on Hyperskill.
+- Completed Modulo Division on Hyperskill.
+- Completed Binary Numbers on Hyperskill.
+- Practiced evaluating multiple Boolean conditions.
+- Successfully converted numbers between decimal and binary systems.
+- Reinforced Boolean expressions through the Trading Risk Calculator.
+- Reviewed the `signum()` method and its return type.
+
+### Challenges
+
+- Distinguishing between the quotient and remainder.
+- Tracking remaining values during decimal-to-binary conversion.
+- Distinguishing method return values from Boolean comparison results.
+
+### Areas to Reinforce
+
+- Binary number conversions.
+- Method return types and expression evaluation.
+
+### Next Steps
+
+- Complete the remaining two topics in Chapter 4.
+- Continue strengthening Java fundamentals.
+- Reinforce previously learned concepts through practical exercises.
+
+---
+
+## Day 10 — December 28, 2026
+
+### Topics Reviewed
+
+- BigDecimal arithmetic and rounding modes
+- Variable declaration, initialization, and scope
+- Conditional variable assignment
+- String parsing using `split()`
+- Array indexing and length
+- Converting strings into BigDecimal objects
+
+### Accomplishments
+
+- Completed a knowledge retention assessment.
+- Corrected a variable scope issue involving conditional statements.
+- Reviewed position sizing calculations and rounding behavior.
+- Reinforced concepts introduced in the Trading Risk Calculator.
+
+### Challenges
+
+- Distinguishing variable declaration from initialization.
+- Understanding variable accessibility outside conditional blocks.
+
+### Areas to Reinforce
+
+- Variable scope and conditional assignment.
+- BigDecimal arithmetic.
+- String parsing and type conversion.
+
+### Next Steps
+
+- Begin Boolean Type and Operations on Hyperskill.
+- Continue Chapter 4 — Arithmetic and Primitive Type Operations.
+
+---
 
 ## Day 9 — December 26, 2026
 
